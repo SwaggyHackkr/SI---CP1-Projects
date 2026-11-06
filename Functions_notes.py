@@ -13,6 +13,8 @@
 #Modularity is the practice of breaking down a program into smaller, manageable, and independent modules or functions. Each module should perform a specific task and can be developed, tested, and maintained independently. This approach enhances code readability, reusability, and maintainability.
 
 #Resuability is the ability to use the same code or function in different parts of a program or in different programs without having to rewrite it. Functions promote reusability by allowing developers to define a block of code once and call it multiple times with different arguments.
+
+
 name=input("Enter your name: ")
 
 def birthday(name, age):
