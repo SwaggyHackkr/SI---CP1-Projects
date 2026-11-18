@@ -1,0 +1,3 @@
+
+        strength = "Strong"
+    else:
