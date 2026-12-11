@@ -48,3 +48,17 @@ avatar = {
 }
 
 print(avatar["Fire"]["Iroh"])
+
+
+
+import turtle as t
+
+import random
+
+t.showturtle
+
+maze_1 = t.Turtle()
+maze_1.penup()
+maze_1.pendown()
+maze_1.foward(500)
+maze_1.backward(500)
